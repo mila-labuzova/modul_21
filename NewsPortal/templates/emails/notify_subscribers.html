@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Новый пост!</title>
+</head>
+<body>
+    <h3>Новая статья: {{ post.name }}</h3>
+    <p>Здравствуй, {{ user.username }}!</p>
+    <p>В твоей любимой категории появилась новая статья.</p>
+    <hr>
+    <p>{{ post.text|truncatechars:50 }}</p>
+    <br>
+    <a href="http://127.0.0.1:8000/news/{{ post.id }}/">Читать полностью</a>
+</body>
+</html>
